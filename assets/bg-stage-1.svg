@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540">
+  <rect width="960" height="540" fill="#bff1ef"/>
+  <path d="M0 390 C180 330 300 470 480 410 C650 355 780 320 960 365 V540 H0 Z" fill="#94ddd8"/>
+  <circle cx="778" cy="130" r="95" fill="#fff6d3" opacity=".75"/>
+  <text x="48" y="78" fill="#39736f" font-family="system-ui, sans-serif" font-size="32" font-weight="700">PLACEHOLDER 1</text>
+</svg>

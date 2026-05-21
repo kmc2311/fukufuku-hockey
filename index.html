@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ふくふくほっけー</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Mochiy+Pop+P+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="game-shell">
+      <section class="topbar" aria-label="game status">
+        <div class="score-card">
+          <span id="leftLabel">ひだり</span>
+          <strong id="leftScore">0</strong>
+        </div>
+        <div class="stage-card">
+          <strong id="timer">10.0</strong>
+        </div>
+        <div class="score-card right">
+          <span id="rightLabel">あいて</span>
+          <strong id="rightScore">0</strong>
+        </div>
+      </section>
+
+      <section class="arena-wrap">
+        <canvas id="game" width="960" height="540" aria-label="ふくふくほっけー"></canvas>
+
+        <div id="menu" class="overlay">
+          <div class="panel">
+            <div class="logo" aria-label="ふくふくほっけー">
+              <span>ふくふく</span>
+              <strong>ほっけー</strong>
+            </div>
+            <p id="resultText" class="result-text" hidden></p>
+
+            <div class="control-group" aria-label="players">
+              <p>にんずう</p>
+              <div class="segmented">
+                <button class="choice active" data-mode="one">ひとり</button>
+                <button class="choice" data-mode="two">ふたり</button>
+              </div>
+            </div>
+
+            <div id="difficultyGroup" class="control-group" aria-label="difficulty">
+              <p>むずかしさ</p>
+              <div class="segmented three">
+                <button class="difficulty active" data-difficulty="easy">かんたん</button>
+                <button class="difficulty" data-difficulty="normal">ふつう</button>
+                <button class="difficulty" data-difficulty="hard">むずかしい</button>
+              </div>
+            </div>
+
+            <div class="control-group" aria-label="rules">
+              <p>るーる</p>
+              <div class="segmented">
+                <button class="rule active" data-rule="time">じかんせい</button>
+                <button class="rule" data-rule="score">5てん</button>
+              </div>
+            </div>
+
+            <button id="startButton" class="start-button">はじめる</button>
+          </div>
+        </div>
+
+        <div id="pauseOverlay" class="overlay hidden">
+          <div class="panel compact">
+            <h2>おやすみ</h2>
+            <button id="resumeButton" class="start-button">つづける</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="controls">
+        <p>ひだり: W / S</p>
+        <p id="rightHelp">みぎ: あいて</p>
+        <p>おやすみ: Space</p>
+      </section>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
